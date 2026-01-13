@@ -1,12 +1,6 @@
 {
-  "name": "mantis-material-free-react",
+  "name": "ams-dashboard",
   "version": "2.0.1",
-  "homepage": "https://mantisdashboard.com/free",
-  "author": {
-    "name": "CodedThemes",
-    "email": "codedthemes@gmail.com",
-    "url": "https://codedthemes.com/"
-  },
   "scripts": {
     "start": "vite",
     "build": "vite build",
@@ -74,5 +68,15 @@
     "eslint-plugin-react-hooks": "7.0.1",
     "prettier": "3.7.4"
   },
-  "packageManager": "yarn@4.12.0"
+  "packageManager": "yarn@4.12.0",
+  "description": "AMS Dashboard - Tactical Inventory and Asset Management System",
+  "keywords": [
+    "ams",
+    "dashboard",
+    "asset management",
+    "tactical",
+    "inventory",
+    "react",
+    "mui"
+  ]
 }

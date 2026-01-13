@@ -10,7 +10,7 @@ import DrawerHeader from './DrawerHeader';
 import DrawerContent from './DrawerContent';
 import MiniDrawerStyled from './MiniDrawerStyled';
 
-import { DRAWER_WIDTH } from 'config';
+import { DRAWER_WIDTH } from 'src/config';
 import { handlerDrawerOpen, useGetMenuMaster } from 'api/menu';
 
 // ==============================|| MAIN LAYOUT - DRAWER ||============================== //
